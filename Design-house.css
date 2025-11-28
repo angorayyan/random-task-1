@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+}
+body{
+    height: 100dvh;
+}
+.container {
+    background-image:linear-gradient(to left, rgb(0, 0, 0, 0.6), rgb(0, 0, 0, 0.6)), url(sample.jpg);
+    min-height: 600px;
+    width: 100%;
+    color: white;
+    position: relative;
+}
+
+.navdiv {
+    display: flex;
+    flex-wrap: wrap; 
+    padding: 10px;
+    justify-content: space-between; 
+}
+
+.logo a{
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(17, 200, 51);
+    background-size: cover;
+    align-items: center;
+    
+    animation-name:spin;
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+}
+
+.logo a:hover{
+    color: green
+    
+}
+
+ul {
+    list-style: none;
+}
+
+
+li {
+    display: inline; 
+    padding: 10px;
+    cursor: pointer;
+   
+}
+li:hover{
+    color:grey
+}
+
+.search-btn {
+    padding: 5px;
+    background-color: rgb(15, 154, 15);
+    color: white;
+    cursor: pointer;
+    border: 0;
+    border-radius: 5px;
+}
+.search-btn:hover{
+    
+    background-color: rgb(4, 55, 4);
+    
+}
+
+.maindiv{
+    height: min(600px);
+    display: block;
+    justify-content: center;
+   /*align-items: center; */
+    align-content: center; 
+    
+}
+.bold {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bolder;
+   
+}
+
+.paragraphs {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.last-btns {
+   text-align: center;
+   margin-top: 20px;
+   cursor: pointer;
+   transition: 150ms ease;
+    
+}
+
+.more{
+    padding: 7px 30px;
+    margin: 10px;
+    font-size: 10px;
+    border-radius: 50px;
+    background-color: rgb(10, 141, 104); 
+    color: white;
+    border: none;
+}
+.more:hover{
+    scale: 1.1;
+   
+}
+
+.sub {
+    background: none;
+    color: white;
+    padding: 7px 30px;
+    font-size: 10px;
+    border-radius: 50px;
+    border: 1px solid rgb(12, 149, 149);
+
+}
+.sub:hover{
+    scale: 1.1;
+   background-color: rgb(12, 141, 104);
+}
+
+footer {
+    display: flex;
+    background-color: rgb(43, 42, 42);
+    height: 200px;
+    color: white;
+    width: 100%;
+    padding: 40px
+    
+}
+.about {
+   position: absolute;
+   right: 5%;
+}
+.loremp{
+    color: rgb(124, 123, 123);
+}
+
+
+label{
+    margin-left: 10px;
+}
+
+@keyframes spin{
+    0%{
+
+    }
+    100%{
+        transform: rotate(360deg);
+        border-radius:50%;
+    }
+}
